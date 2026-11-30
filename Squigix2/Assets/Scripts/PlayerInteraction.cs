@@ -15,7 +15,7 @@ public class PlayerInteraction : InitComponent
     {
         if(Vector3.Distance(transform.position, ObjectList.exitPortal.transform.position) <= 5)
         {
-            ObjectList.exitPortal.ExecuteExit();
+            ObjectList.exitPortal.LeverExit();
         }
     }
     void OnDestroy()
