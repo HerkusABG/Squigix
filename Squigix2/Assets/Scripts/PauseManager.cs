@@ -16,8 +16,6 @@ public class PauseManager : InitComponent
     [SerializeField]
     InputActionReference escape;
 
-    [SerializeField]
-    GameObject infoScreen;
 
     private bool isPaused;
 
@@ -44,7 +42,6 @@ public class PauseManager : InitComponent
                 PauseWindow.SetActive(false);
                 Time.timeScale = 1;
                 isPaused = false;
-                infoScreen.SetActive(true);
             }
         }
         else
@@ -54,7 +51,6 @@ public class PauseManager : InitComponent
             PauseWindow.SetActive(true);
             Time.timeScale = 0;
             isPaused = true;
-            infoScreen.SetActive(false);
         }
         
     }

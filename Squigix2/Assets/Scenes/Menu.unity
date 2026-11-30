@@ -926,7 +926,7 @@ AudioSource:
   m_GameObject: {fileID: 492414560}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -611909910020094243, guid: 3c0b59dda7f6a05478f711959deb4df0, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 412d7c474a3ded040a51e2b985e01f42, type: 3}
   m_PlayOnAwake: 0
@@ -2273,6 +2273,7 @@ MonoBehaviour:
     value: {fileID: 724269549}
   - key: UI
     value: {fileID: 492414561}
+  mixer: {fileID: 24100000, guid: 3c0b59dda7f6a05478f711959deb4df0, type: 2}
 --- !u!4 &1455057433
 Transform:
   m_ObjectHideFlags: 0
