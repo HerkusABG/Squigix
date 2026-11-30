@@ -52,6 +52,7 @@ public class NightButton : InitComponent
     {
         if(Vector3.Distance(transform.position, ObjectList.SquigixMove.transform.position) <= 2)
         {
+            if (isPressed) return;
             ButtonPressExecute();
         }
     }

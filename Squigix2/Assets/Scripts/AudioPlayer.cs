@@ -25,15 +25,18 @@ public class AudioPlayer : InitComponent
         if (audioType == AudioType.Music)
         {
             AudioList[(int)audioType].volume = final;
+            PlayerPrefs.SetFloat("MusicVolume", final);
         }
         else if(audioType == AudioType.Ambience)
         {
             AudioList[(int)audioType].volume = final;
+            PlayerPrefs.SetFloat("AmbienceVolume", final);
         }
         else if (audioType == AudioType.SFX)
         {
             //insert SFX code here
             audioClipDatabase.ChangeSFXVolume(final);
+            PlayerPrefs.SetFloat("SFXVolume", final);
         }
     }
 

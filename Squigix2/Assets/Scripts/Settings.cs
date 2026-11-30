@@ -21,6 +21,18 @@ public class Settings : InitComponent
     public override void Initialize()
     {
         isFullscreenActive = true;
+
+
+        Slider sliderMusic = SliderList[0].GetComponent<Slider>();
+        sliderMusic.value = PlayerPrefs.GetFloat("MusicVolume") * sliderMusic.maxValue;
+
+        Slider sliderAmbient = SliderList[1].GetComponent<Slider>();
+        sliderAmbient.value = PlayerPrefs.GetFloat("AmbienceVolume") * sliderAmbient.maxValue;
+
+        Slider sliderSFX = SliderList[2].GetComponent<Slider>();
+        sliderSFX.value = PlayerPrefs.GetFloat("SFXVolume") * sliderSFX.maxValue;
+
+
     }
 
     public void AudioChange(int audioType)
